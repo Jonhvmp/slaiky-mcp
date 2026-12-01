@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "chat": {
+      "serverUrl": "https://app.slaiky.xyz/api/mcp"
+    }
+  }
+}

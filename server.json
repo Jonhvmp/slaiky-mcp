@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "xyz.slaiky/slaiky",
+  "title": "Slaiky",
+  "description": "Your team chat as you: read and search channels, post and reply, edit canvases and lists.",
+  "version": "1.0.0",
+  "websiteUrl": "https://slaiky.xyz",
+  "repository": {
+    "url": "https://github.com/Jonhvmp/slaiky-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.slaiky.xyz/api/mcp"
+    }
+  ]
+}

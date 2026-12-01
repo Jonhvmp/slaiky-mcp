@@ -1,0 +1,18 @@
+{
+  "name": "slaiky",
+  "displayName": "Slaiky",
+  "version": "1.0.0",
+  "description": "Use your Slaiky team chat from Claude: catch up on channels and threads, search messages and files, find people, post and reply as you, and keep canvases, lists and workflows up to date. It acts as you, only in the workspaces you pick when you connect.",
+  "author": {
+    "name": "DeepFrame",
+    "url": "https://slaiky.xyz"
+  },
+  "homepage": "https://slaiky.xyz",
+  "license": "MIT",
+  "keywords": ["team chat", "messages", "channels", "threads", "canvases", "workflows"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://slaiky.xyz/docs/mcp",
+  "supportUrl": "https://slaiky.xyz/privacy",
+  "privacyPolicyUrl": "https://slaiky.xyz/privacy",
+  "termsOfServiceUrl": "https://slaiky.xyz/terms"
+}

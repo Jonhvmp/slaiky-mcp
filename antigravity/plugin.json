@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "slaiky",
+  "displayName": "Slaiky",
+  "version": "1.0.0",
+  "description": "Your Slaiky team chat in Antigravity: catch up on channels and threads, search messages, find people, and post updates as you once you approve them.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What did my team say in Slaiky today? Sum up each channel in a few lines.",
+    "Search Slaiky for what my team said about this bug and tell me what they already tried.",
+    "Draft a Slaiky update about what we just changed and show it to me before you post it."
+  ],
+  "author": {
+    "name": "DeepFrame",
+    "url": "https://slaiky.xyz"
+  },
+  "homepage": "https://slaiky.xyz/docs/mcp",
+  "license": "MIT",
+  "keywords": ["slaiky", "team-chat", "messages", "channels", "threads", "canvases", "workflows"]
+}

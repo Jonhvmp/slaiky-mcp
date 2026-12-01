@@ -1,0 +1,17 @@
+{
+  "name": "slaiky",
+  "owner": {
+    "name": "DeepFrame",
+    "url": "https://slaiky.xyz"
+  },
+  "metadata": {
+    "description": "Slaiky's plugin for Claude Code: your team chat, as you."
+  },
+  "plugins": [
+    {
+      "name": "slaiky",
+      "source": "./claude",
+      "description": "Use your Slaiky team chat from Claude: catch up on channels and threads, search messages and files, find people, post and reply as you, and keep canvases, lists and workflows up to date."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "slaiky": {
+      "type": "http",
+      "url": "https://app.slaiky.xyz/api/mcp"
+    }
+  }
+}
