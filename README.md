@@ -4,6 +4,8 @@
 
 Your AI acts as you. It catches you up on what your team said, searches messages and files, finds people, posts and replies under your name, and keeps canvases, lists and workflows up to date, only in the workspaces you pick.
 
+[![Slaiky MCP connector](https://glama.ai/mcp/connectors/xyz.slaiky/slaiky/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.slaiky/slaiky)
+
 [Website](https://slaiky.xyz) · [Connect your AI (docs)](https://slaiky.xyz/docs/mcp) · [Every tool](https://slaiky.xyz/docs/reference/mcp) · [Download](https://slaiky.xyz/download) · [Pricing](https://slaiky.xyz/pricing)
 
 ## The server
