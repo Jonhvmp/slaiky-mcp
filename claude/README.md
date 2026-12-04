@@ -2,6 +2,14 @@
 
 Slaiky is a team chat with channels, threads, canvases, lists and workflows. This plugin connects Claude to your Slaiky workspaces, so Claude can catch you up on what your team said, search messages and files, find people, post messages and replies as you, add reactions, read and update canvases and lists, and start your team's workflows.
 
+## Install
+
+In Claude, add Slaiky from the plugin directory. In Claude Code:
+
+```
+/plugin install slaiky --marketplace Jonhvmp/slaiky-mcp
+```
+
 ## How it works
 
 The plugin has two parts:
